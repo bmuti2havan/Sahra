@@ -919,8 +919,8 @@ function regionList(r){const x=REG[r];return `<p class="maptitle">${x[0]}</p><di
 /* ---------- ana sayfa ---------- */
 function home(){
 const Y=sget('sahra_y',[]);const act=Y.reduce((a,y)=>a+y.tq.length,0);
-app.innerHTML=`<section class="home"><div class="wrap"><div class="safe"><p class="kick">Çatışmadaysan, önce bu</p><h1>Önce güvenlik: Siper al, seslen, sonra müdahale et.</h1><ol class="s5"><li><b>Siper al, karşılık ver.</b> Ateş üstünlüğü yaralı için ilk yardımdır.</li><li><b>Siperden seslen:</b> \"Kendinde misin? Siper al! Turnikeni tak!\"</li><li><b>Yanıt yoksa planla:</b> örtü ateşi, rota, kim çekecek.</li><li><b>Sürükle:</b> yaralıyı siper arkasına al.</li><li><b>Siperde:</b> yüksek-sıkı turnike, sonra MARCH.</li></ol><figure class="fig" style="margin-top:10px">${FIG.cuf.s}</figure><div class="row" style="margin-top:10px;max-width:520px"><a class="btn r" href="#atesalti">Ayrıntılı anlatım</a><a class="btn g" href="#march">Sonra: MARCH</a></div></div><div class="hero">
-<div><h2 style="font-size:clamp(30px,5.6vw,44px)">Yaralı var. Ne oldu?</h2>
+app.innerHTML=`<section class="home"><div class="wrap"><div class="hero">
+<div><h1>Yaralı var. Ne oldu?</h1>
 <p class="lede">Muharebede, eğitimde ve arazide hayat kurtaran adımlar: TCCC esaslı, Türkiye'nin arazisine ve iklimine göre. Bölgeye dokun, yaz ya da bir araç aç.</p>
 <div class="search"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Ara: turnike, akrep, soba, irtifa…" aria-label="Konu ara" autocomplete="off"></div>
 <div class="res" id="res"></div>
