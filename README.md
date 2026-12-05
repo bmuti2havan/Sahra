@@ -2,7 +2,7 @@
 
 Sahada, muharebede ve arazide ilk yardım için hazırlanmış, telefonda çalışan tek dosyalık bir rehber. Eğitim ve hatırlatma amaçlıdır.
 
-**Yayın:** https://bmuti2havan.github.io/sahra/
+**Yayın:** https://bmuti2havan.github.io/Sahra/
 
 ## İçerik
 - Önce güvenlik: ateş altında bakım (siper, seslen, sürükle, turnike)
